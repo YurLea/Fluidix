@@ -3,7 +3,6 @@ using UnityEngine;
 
 namespace Simulations.MatthiasMullerSPH
 {
-
     public class MatthiasMullerSPH : MonoBehaviour, ISimulation
     {
         // Start is called once before the first execution of Update after the MonoBehaviour is created

@@ -1,0 +1,40 @@
+#pragma kernel BuildGrid
+#pragma kernel FindNeighbors
+#pragma kernel ComputeDensityPressure
+#pragma kernel ComputeForces
+#pragma kernel Integrate
+
+// BuildGrid: заполнение сетки частицами
+[numthreads(256, 1, 1)]
+void BuildGrid(uint3 id : SV_DispatchThreadID)
+{
+
+}
+
+// FindNeighbors: нахождение соседей
+[numthreads(256, 1, 1)]
+void FindNeighbors(uint3 id : SV_DispatchThreadID)
+{
+    
+}
+
+// ComputeDensityPressure: расчёт параметров ρ и p 
+[numthreads(256, 1, 1)]
+void ComputeDensityPressure(uint3 id : SV_DispatchThreadID)
+{
+    
+}
+
+// ComputeForces: давление + вязкость + поверхностное натяжение + гравитация
+[numthreads(256, 1, 1)]
+void ComputeForces(uint3 id : SV_DispatchThreadID)
+{
+    
+}
+
+// Integrate: интегрируем движение
+[numthreads(256, 1, 1)]
+void Integrate(uint3 id : SV_DispatchThreadID)
+{
+    
+}
